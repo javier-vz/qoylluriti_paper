@@ -1,0 +1,101 @@
+id,categoria,pregunta,respuesta_oro,propiedad,entidades,estrato
+P001,A_espacial,¿Dónde se encuentra Capilla de Tayankani?,Tayancani,estaEn,CapillaTayankani; Tayancani,solo_campo
+P002,A_espacial,¿Dónde se encuentra Gruta de Tayankani?,Tayancani,estaEn,GrutaTayankani; Tayancani,solo_campo
+P003,A_espacial,¿Dónde se encuentra Inti Alabado (2025)?,Tayancani,estaEn,IntiAlabado_2025; Tayancani,solo_campo
+P004,A_espacial,¿Dónde se encuentra Inti Lloksimuy?,Tayancani,estaEn,IntiLloksimuy; Tayancani,solo_campo
+P005,A_espacial,¿Dónde se encuentra Casa del Prioste en Ocongate?,Ocongate,estaEn,CasaPriosteOcongate; Ocongate,documentado
+P006,A_espacial,¿Dónde se encuentra Plaza de Ocongate?,Ocongate,estaEn,PlazaOcongate; Ocongate,documentado
+P007,A_espacial,¿Dónde se encuentra Celda de los Ukukus de Paucartambo?,Santuario del Señor de Qoyllur Rit'i,estaEn,CeldaUkukusPaucartambo; SantuarioQoylluriti,solo_campo
+P008,A_espacial,¿Dónde se encuentra Mamachapata?,Santuario del Señor de Qoyllur Rit'i,estaEn,Mamachapata; SantuarioQoylluriti,documentado
+P009,A_espacial,¿Dónde se encuentra P'achakunapata?,Santuario del Señor de Qoyllur Rit'i,estaEn,Pachakunapata; SantuarioQoylluriti,solo_campo
+P010,A_espacial,¿Dónde se encuentra Cementerio de Paucartambo?,Paucartambo,estaEn,CementerioPaucartambo; Paucartambo,documentado
+P011,A_espacial,¿Dónde se encuentra Iglesia de Paucartambo?,Paucartambo,estaEn,IglesiaPaucartambo; Paucartambo,documentado
+P012,A_espacial,¿Dónde se encuentra Plaza de Armas de Paucartambo?,Paucartambo,estaEn,PlazaPaucartambo; Paucartambo,documentado
+P013,A_espacial,¿Dónde se encuentra Glaciar Colque Punku?,Ausangate,estaEn,ColquePunku; Ausangate,documentado
+P014,A_espacial,¿Dónde se encuentra Sinakara?,Ausangate,estaEn,Sinakara; Ausangate,documentado
+P015,A_espacial,¿Dónde se encuentra Gruta de Yanaqancha?,Yanaqancha,estaEn,GrutaYanaqancha; Yanaqancha,solo_campo
+P016,A_espacial,¿Dónde se encuentra Iglesia de Ccatcca?,Ccatcca,estaEn,IglesiaCcatcca; Ccatcca,documentado
+P017,A_espacial,¿Dónde se encuentra Plaza de Armas de Ccatcca?,Ccatcca,estaEn,PlazaCcatcca; Ccatcca,documentado
+P018,A_espacial,¿Dónde se encuentra Santuario del Señor de Qoyllur Rit'i?,Sinakara,estaEn,SantuarioQoylluriti; Sinakara,documentado
+P019,A_espacial,¿A qué altitud se encuentra Glaciar Colque Punku?,5200 msnm,tieneAltitudMetros,ColquePunku,documentado
+P020,A_espacial,¿A qué altitud se encuentra Sinakara?,4650 msnm,tieneAltitudMetros,Sinakara,documentado
+P021,A_espacial,¿Por qué lugares pasa Lomada / Loman Pureq (2025)?,"Escalerachayoq, Inti Lloksimuy, Machu Cruz, Q'espi Cruz, Qquchiyoc Wayq'o, Yanaqancha, Laguna Yanaqocha",pasaPor,Lomada_2025,solo_campo
+P022,A_espacial,¿Dónde comienza y dónde termina Lomada / Loman Pureq (2025)?,Comienza en Santuario del Señor de Qoyllur Rit'i y termina en Inti Alabado (2025),desde/conduceA,Lomada_2025; SantuarioQoylluriti; IntiAlabado_2025,solo_campo
+P023,A_espacial,¿Por qué lugares pasa Viaje vehicular a Mahuayani (2025)?,"Ccatcca, Huancarani, Ocongate",pasaPor,ViajeVehicular_Paucartambo_Mahuayani_2025,solo_campo
+P024,A_espacial,¿Dónde comienza y dónde termina Viaje vehicular a Mahuayani (2025)?,Comienza en Paucartambo y termina en Mahuayani,desde/conduceA,ViajeVehicular_Paucartambo_Mahuayani_2025; Paucartambo; Mahuayani,solo_campo
+P025,B_temporal,¿En qué día o momento de la peregrinación ocurre Evento previo al peregrinaje (2025)?,Día 1: Sábado de preparación,defineMarcoTemporal,EventoPrevioPeregrinaje_Paucartambo_2025_06_14; Dia1_SabadoPreparacion,documentado
+P026,B_temporal,¿En qué día o momento de la peregrinación ocurre Comida comunitaria en Ccatcca (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,ComidaCcatcca_2025; Dia2_DomingoPartida,documentado
+P027,B_temporal,¿En qué día o momento de la peregrinación ocurre Misa inicial en Paucartambo (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,MisaInicial_Paucartambo_2025; Dia2_DomingoPartida,documentado
+P028,B_temporal,¿En qué día o momento de la peregrinación ocurre Parada en Huancarani (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,ParadaHuancarani_2025; Dia2_DomingoPartida,documentado
+P029,B_temporal,¿En qué día o momento de la peregrinación ocurre Paso por la casa del prioste (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,PasoCasaPrioste; Dia2_DomingoPartida,documentado
+P030,B_temporal,¿En qué día o momento de la peregrinación ocurre Ritual de vestimenta de danzantes (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,RitualVestimentaDanzantes_2025; Dia2_DomingoPartida,documentado
+P031,B_temporal,¿En qué día o momento de la peregrinación ocurre Romería en Paucartambo (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,RomeriaPaucartambo_2025_06_15; Dia2_DomingoPartida,documentado
+P032,B_temporal,¿En qué día o momento de la peregrinación ocurre Viaje vehicular a Mahuayani (2025)?,Día 2: Domingo de partida y viaje,defineMarcoTemporal,ViajeVehicular_Paucartambo_Mahuayani_2025; Dia2_DomingoPartida,solo_campo
+P033,B_temporal,¿En qué día o momento de la peregrinación ocurre Caminata Mahuayani-Santuario (2025)?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,Caminata_Mahuayani_Santuario_2025; Dia3_LunesAscenso,documentado
+P034,B_temporal,¿En qué día o momento de la peregrinación ocurre Veneración en el templo del santuario (2025)?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,CeremoniaVeneracion_Templo_Qoylluriti_2025; Dia3_LunesAscenso,documentado
+P035,B_temporal,¿En qué día o momento de la peregrinación ocurre Descanso en celda de Ukukus (2025)?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,DescansoCeldaUkukus_2025; Dia3_LunesAscenso,documentado
+P036,B_temporal,¿En qué día o momento de la peregrinación ocurre Misa de Ukukus (2025)?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,MisaUkukus_2025; Dia3_LunesAscenso,documentado
+P037,B_temporal,¿En qué día o momento de la peregrinación ocurre P'achakunapata?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,Pachakunapata; Dia3_LunesAscenso,solo_campo
+P038,B_temporal,¿En qué día o momento de la peregrinación ocurre Procesión a Mamachapata (2025)?,Día 3: Lunes de ascenso al santuario,defineMarcoTemporal,ProcesionMamachapata_2025; Dia3_LunesAscenso,documentado
+P039,B_temporal,¿En qué día o momento de la peregrinación ocurre Bajada del Colque Punku (2025)?,Día 4: Martes de descenso e inicio de la lomada,defineMarcoTemporal,BajadaColquePunku_2025; Dia4_MartesDescensoYLomada,documentado
+P040,B_temporal,¿En qué día o momento de la peregrinación ocurre Descanso en Yanaqancha (2025)?,Día 4: Martes de descenso e inicio de la lomada,defineMarcoTemporal,DescansoYanaqancha_2025; Dia4_MartesDescensoYLomada,documentado
+P041,B_temporal,¿En qué día o momento de la peregrinación ocurre Lomada / Loman Pureq (2025)?,Día 4: Martes de descenso e inicio de la lomada | Noche del martes al miércoles (durante la lomada),defineMarcoTemporal,Dia4_MartesDescensoYLomada; Lomada_2025; NocheMartesMiercoles_Lomada,solo_campo
+P042,B_temporal,¿En qué día o momento de la peregrinación ocurre Ritual de despedida en Yanaqocha (2025)?,Día 4: Martes de descenso e inicio de la lomada,defineMarcoTemporal,RitualDespedida_Yanaqocha_2025; Dia4_MartesDescensoYLomada,documentado
+P043,B_temporal,¿En qué día o momento de la peregrinación ocurre Ritual en Machu Cruz (2025)?,Día 4: Martes de descenso e inicio de la lomada,defineMarcoTemporal,RitualMachuCruz_2025; Dia4_MartesDescensoYLomada,documentado
+P044,B_temporal,¿En qué día o momento de la peregrinación ocurre Dejar imagen en capilla de Tayancani (2025)?,Día 5: Miércoles del alba y finalización,defineMarcoTemporal,DejaImagenEnCapillaTayancani_2025; Dia5_MiercolesAlba,documentado
+P045,B_temporal,¿En qué día o momento de la peregrinación ocurre Inti Alabado (2025)?,Día 5: Miércoles del alba y finalización,defineMarcoTemporal,IntiAlabado_2025; Dia5_MiercolesAlba,solo_campo
+P046,B_temporal,¿En qué día o momento de la peregrinación ocurre Procesión de entrada a Ocongate (2025)?,Día 5: Miércoles del alba y finalización,defineMarcoTemporal,ProcesionEntradaOcongate_2025; Dia5_MiercolesAlba,documentado
+P047,B_temporal,¿En qué día o momento de la peregrinación ocurre Ritual en gruta de Tayankani (2025)?,Día 5: Miércoles del alba y finalización,defineMarcoTemporal,RitualGrutaTayankani_2025; Dia5_MiercolesAlba,documentado
+P048,B_temporal,¿En qué día o momento de la peregrinación ocurre Traslado de la imagen a Ocongate (2025)?,Día 5: Miércoles del alba y finalización,defineMarcoTemporal,TrasladoImagenSenorOcongate_Tayancani_2025; Dia5_MiercolesAlba,documentado
+P049,B_temporal,¿En qué día o momento de la peregrinación ocurre Subida al Colque Punku (2025)?,Noche del lunes al martes (en el glaciar),defineMarcoTemporal,SubidaColquePunku_2025; NocheLunesMartes_Glaciar,documentado
+P050,B_temporal,¿En qué día o momento de la peregrinación ocurre Canto en Q'espi Cruz (2025)?,Noche del martes al miércoles (durante la lomada),defineMarcoTemporal,CantoQespiCruz_2025; NocheMartesMiercoles_Lomada,documentado
+P051,B_temporal,¿En qué día o momento de la peregrinación ocurre Escalerachayoq?,Noche del martes al miércoles (durante la lomada),defineMarcoTemporal,Escalerachayoq; NocheMartesMiercoles_Lomada,solo_campo
+P052,B_temporal,¿Cuántas horas dura Bajada del Colque Punku (2025)?,3.0 horas,tieneDuracionHoras,BajadaColquePunku_2025,documentado
+P053,B_temporal,¿Cuántas horas dura Caminata Mahuayani-Santuario (2025)?,5.0 horas,tieneDuracionHoras,Caminata_Mahuayani_Santuario_2025,documentado
+P054,B_temporal,¿Cuántas horas dura Festividad del Señor de Qoyllur Rit'i?,120.0 horas,tieneDuracionHoras,FestividadQoylluriti,documentado
+P055,B_temporal,¿Cuántas horas dura Lomada / Loman Pureq (2025)?,24.0 horas,tieneDuracionHoras,Lomada_2025,solo_campo
+P056,B_temporal,¿Cuántas horas dura Subida al Colque Punku (2025)?,6.5 horas,tieneDuracionHoras,SubidaColquePunku_2025,documentado
+P057,B_temporal,¿En qué fecha ocurrió Día 1: Sábado de preparación en 2025?,2025-06-14,tieneFecha,Dia1_SabadoPreparacion,documentado
+P058,B_temporal,¿En qué fecha ocurrió Día 2: Domingo de partida y viaje en 2025?,2025-06-15,tieneFecha,Dia2_DomingoPartida,documentado
+P059,B_temporal,¿En qué fecha ocurrió Día 3: Lunes de ascenso al santuario en 2025?,lunes | 2025-06-16,tieneFecha,Dia3_LunesAscenso,documentado
+P060,B_temporal,¿En qué fecha ocurrió Noche del lunes al martes (en el glaciar) en 2025?,2025-06-16,tieneFecha,NocheLunesMartes_Glaciar,documentado
+P061,B_temporal,¿En qué fecha ocurrió Día 4: Martes de descenso e inicio de la lomada en 2025?,2025-06-17,tieneFecha,Dia4_MartesDescensoYLomada,documentado
+P062,B_temporal,¿En qué fecha ocurrió Noche del martes al miércoles (durante la lomada) en 2025?,2025-06-17,tieneFecha,NocheMartesMiercoles_Lomada,documentado
+P063,B_temporal,¿En qué fecha ocurrió Día 5: Miércoles del alba y finalización en 2025?,2025-06-18,tieneFecha,Dia5_MiercolesAlba,documentado
+P064,C_participativa,¿Quién realiza Canto en Q'espi Cruz (2025)?,Nación Paucartambo,realizadoPor,CantoQespiCruz_2025; NacionPaucartambo,documentado
+P065,C_participativa,¿Quién realiza Veneración en el templo del santuario (2025)?,Nación Paucartambo,realizadoPor,CeremoniaVeneracion_Templo_Qoylluriti_2025; NacionPaucartambo,documentado
+P066,C_participativa,¿Quién realiza Descanso en Yanaqancha (2025)?,Nación Paucartambo,realizadoPor,DescansoYanaqancha_2025; NacionPaucartambo,documentado
+P067,C_participativa,¿Quién realiza Escalerachayoq?,Nación Paucartambo,realizadoPor,Escalerachayoq; NacionPaucartambo,solo_campo
+P068,C_participativa,¿Quién realiza Inti Alabado (2025)?,Nación Paucartambo,realizadoPor,IntiAlabado_2025; NacionPaucartambo,solo_campo
+P069,C_participativa,¿Quién realiza Misa inicial en Paucartambo (2025)?,Nación Paucartambo,realizadoPor,MisaInicial_Paucartambo_2025; NacionPaucartambo,documentado
+P070,C_participativa,¿Quién realiza P'achakunapata?,Nación Paucartambo,realizadoPor,Pachakunapata; NacionPaucartambo,solo_campo
+P071,C_participativa,¿Quién realiza Parada en Huancarani (2025)?,Nación Paucartambo,realizadoPor,ParadaHuancarani_2025; NacionPaucartambo,documentado
+P072,C_participativa,¿Quién realiza Procesión de entrada a Ocongate (2025)?,Nación Paucartambo,realizadoPor,ProcesionEntradaOcongate_2025; NacionPaucartambo,documentado
+P073,C_participativa,¿Quién realiza Procesión a Mamachapata (2025)?,Nación Paucartambo,realizadoPor,ProcesionMamachapata_2025; NacionPaucartambo,documentado
+P074,C_participativa,¿Quién realiza Ritual de despedida en Yanaqocha (2025)?,Nación Paucartambo,realizadoPor,RitualDespedida_Yanaqocha_2025; NacionPaucartambo,documentado
+P075,C_participativa,¿Quién realiza Ritual en Machu Cruz (2025)?,Nación Paucartambo,realizadoPor,RitualMachuCruz_2025; NacionPaucartambo,documentado
+P076,C_participativa,¿Quién realiza Ritual de vestimenta de danzantes (2025)?,Nación Paucartambo | Ukumaris de Paucartambo (2025),realizadoPor,NacionPaucartambo; RitualVestimentaDanzantes_2025; Ukumaris_Paucartambo_2025,documentado
+P077,C_participativa,¿Quién realiza Comida comunitaria en Ccatcca (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,ComidaCcatcca_2025; Ukumaris_Paucartambo_2025,documentado
+P078,C_participativa,¿Quién realiza Descanso en celda de Ukukus (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,DescansoCeldaUkukus_2025; Ukumaris_Paucartambo_2025,documentado
+P079,C_participativa,¿Quién realiza Misa de Ukukus (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,MisaUkukus_2025; Ukumaris_Paucartambo_2025,documentado
+P080,C_participativa,¿Quién realiza Ritual en gruta de Tayankani (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,RitualGrutaTayankani_2025; Ukumaris_Paucartambo_2025,documentado
+P081,C_participativa,¿Quién realiza Subida al Colque Punku (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,SubidaColquePunku_2025; Ukumaris_Paucartambo_2025,documentado
+P082,C_participativa,¿Quién realiza Viaje vehicular a Mahuayani (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,ViajeVehicular_Paucartambo_Mahuayani_2025; Ukumaris_Paucartambo_2025,solo_campo
+P083,C_participativa,¿Quién realiza Visita a la iglesia de Ccatcca (2025)?,Ukumaris de Paucartambo (2025),realizadoPor,VisitaIglesiaCcatcca_2025; Ukumaris_Paucartambo_2025,documentado
+P084,D_material,¿Qué partes componen Traje de Ukumari?,"Camisa blanca, Cruz de cobre del ukuku, Guantes del ukuku, Huaqollo, Pellón, Puyka, Silbato del ukuku, Sorriago, Umak'ara",tieneParte,TrajeUkumari,documentado
+P085,D_material,¿De qué material está hecho Chuzos?,cuero con taches metálicos,hechoDeRitual,Chuzos,documentado
+P086,D_material,¿De qué material está hecho Cruz de cobre del ukuku?,cobre,hechoDeRitual,CruzCobreUkuku,documentado
+P087,D_material,¿De qué material está hecho Huaqollo?,lana tejida,hechoDeRitual,Huaqollo,documentado
+P088,D_material,¿De qué material está hecho Pellón?,lana,hechoDeRitual,Pellon,documentado
+P089,D_material,¿De qué material está hecho Puyka?,caña,hechoDeRitual,Puyka,documentado
+P090,D_material,¿De qué material está hecho Sorriago?,cuero trenzado,hechoDeRitual,Sorriago,documentado
+P091,D_material,¿De qué material está hecho Traje de Ukumari?,lana,hechoDeRitual,TrajeUkumari,documentado
+P092,D_material,¿De qué material está hecho Umak'ara?,cuero,hechoDeRitual,Umakhara,documentado
+P093,E_nombre_local,¿Cuál es el nombre local o quechua de Escalerachayoq?,Escalerachayoq,tieneNombreLocal,Escalerachayoq,solo_campo
+P094,E_nombre_local,¿Cuál es el nombre local o quechua de Huaqollo?,huaqollo,tieneNombreLocal,Huaqollo,documentado
+P095,E_nombre_local,¿Cuál es el nombre local o quechua de Inti Alabado (2025)?,Inti Lloksimuy,tieneNombreLocal,IntiAlabado_2025,solo_campo
+P096,E_nombre_local,¿Cuál es el nombre local o quechua de Lomada / Loman Pureq (2025)?,lomada | loman pureq,tieneNombreLocal,Lomada_2025,solo_campo
+P097,E_nombre_local,¿Cuál es el nombre local o quechua de P'achakunapata?,P'achakunapata,tieneNombreLocal,Pachakunapata,solo_campo
+P098,E_nombre_local,¿Cuál es el nombre local o quechua de Pellón?,bellón | pellón,tieneNombreLocal,Pellon,documentado
+P099,E_nombre_local,¿Cuál es el nombre local o quechua de Puyka?,puyka,tieneNombreLocal,Puyka,documentado
+P100,E_nombre_local,¿Cuál es el nombre local o quechua de Umak'ara?,umak'ara | umaqhara,tieneNombreLocal,Umakhara,documentado
