@@ -47,12 +47,16 @@ def main():
     out = args.out or f"respuestas_{args.condicion}_{args.model.replace('/','_').replace(':','_')}.jsonl"
 
     ask = ask_groq if args.backend=='groq' else ask_ollama
-    probes = [json.loads(l) for l in open(args.probes)]
+    probes = [json.loads(l) for l in open(args.probes, encoding='utf-8')]
     hechas = set()
-    if os.path.exists(out):  # reanudable
-        hechas = {json.loads(l)['id'] for l in open(out)}
+    if os.path.exists(out):  # reanudable (tolera archivos viejos en cp1252)
+        try:
+            lineas = open(out, encoding='utf-8').readlines()
+        except UnicodeDecodeError:
+            lineas = open(out, encoding='cp1252').readlines()
+        hechas = {json.loads(l)['id'] for l in lineas if l.strip()}
         print(f"Reanudando: {len(hechas)} ya respondidas")
-    with open(out,'a') as f:
+    with open(out,'a',encoding='utf-8') as f:
         for p in probes:
             if p['id'] in hechas: continue
             try:
